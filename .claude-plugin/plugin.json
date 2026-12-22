@@ -1,5 +1,5 @@
 {
-  "name": "posterly",
+  "name": "posterly-social",
   "displayName": "posterly",
   "version": "1.4.0",
   "description": "Social publishing for Claude: validate and schedule posts, upload existing media, manage social inboxes, and read analytics across 18 platforms through MCP.",

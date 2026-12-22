@@ -10,7 +10,7 @@
   },
   "plugins": [
     {
-      "name": "posterly",
+      "name": "posterly-social",
       "description": "Social publishing for Claude: validate and schedule posts, upload existing media, manage social inboxes, and read analytics across 18 platforms through MCP.",
       "source": "./",
       "strict": true
