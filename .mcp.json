@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "posterly": {
+      "type": "http",
+      "url": "https://www.poster.ly/api/mcp/claude"
+    }
+  }
+}

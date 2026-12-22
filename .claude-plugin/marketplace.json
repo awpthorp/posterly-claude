@@ -1,0 +1,19 @@
+{
+  "name": "posterly-claude",
+  "owner": {
+    "name": "posterly",
+    "email": "alex@poster.ly"
+  },
+  "metadata": {
+    "description": "posterly social media scheduling plugin for Claude across 18 platforms",
+    "version": "1.4.0"
+  },
+  "plugins": [
+    {
+      "name": "posterly",
+      "description": "Social publishing for Claude: validate and schedule posts, upload existing media, manage social inboxes, and read analytics across 18 platforms through MCP.",
+      "source": "./",
+      "strict": true
+    }
+  ]
+}

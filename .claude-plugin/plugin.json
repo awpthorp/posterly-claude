@@ -1,0 +1,34 @@
+{
+  "name": "posterly",
+  "displayName": "posterly",
+  "version": "1.4.0",
+  "description": "Social publishing for Claude: validate and schedule posts, upload existing media, manage social inboxes, and read analytics across 18 platforms through MCP.",
+  "author": {
+    "name": "posterly",
+    "email": "alex@poster.ly",
+    "url": "https://www.poster.ly"
+  },
+  "homepage": "https://www.poster.ly/agents",
+  "repository": "https://github.com/awpthorp/posterly-claude",
+  "license": "MIT",
+  "keywords": [
+    "posterly",
+    "social-media",
+    "scheduling",
+    "automation",
+    "mcp",
+    "cli",
+    "instagram",
+    "tiktok",
+    "linkedin",
+    "youtube",
+    "twitter",
+    "facebook",
+    "threads",
+    "pinterest",
+    "google-business-profile",
+    "slack",
+    "discord"
+  ],
+  "privacyPolicyUrl": "https://www.poster.ly/privacy"
+}
